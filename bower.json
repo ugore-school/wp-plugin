@@ -1,0 +1,21 @@
+{
+	"name": "wp-ugore",
+	"description": "Не нужно думать зачем.",
+	"main": "Gruntfile.js",
+	"authors": [
+		"ProjectSoft <projectsoft2009@yandex.ru>"
+	],
+	"license": "MIT",
+	"homepage": "https://github.com/ugore-school/wp-plugin",
+	"ignore": [
+		"**/.*",
+		"node_modules",
+		"bower_components",
+		"test",
+		"tests"
+	],
+	"dependencies": {
+		"jquery": "^3.6.0",
+		"fancybox": "3.5.7"
+	}
+}
