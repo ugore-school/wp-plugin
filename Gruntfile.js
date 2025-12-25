@@ -100,6 +100,9 @@ module.exports = function(grunt) {
 					],
 					'test/css/admin.css' : [
 						'src/admin.less'
+					],
+					'test/css/noto-color-emoji.css' : [
+						'src/noto-color-emoji.less'
 					]
 				}
 			}
@@ -122,6 +125,9 @@ module.exports = function(grunt) {
 					'test/css/jquery.fancybox.css' : [
 						'test/css/jquery.fancybox.css'
 					],
+					'test/css/noto-color-emoji.css' : [
+						'src/noto-color-emoji.less'
+					]
 				}
 			}
 		},
@@ -136,6 +142,9 @@ module.exports = function(grunt) {
 					],
 					'ugore/css//jquery.fancybox.css': [
 						'test/css/jquery.fancybox.css'
+					],
+					'ugore/css/noto-color-emoji.css' : [
+						'src/noto-color-emoji.less'
 					]
 				}
 			}
@@ -149,7 +158,8 @@ module.exports = function(grunt) {
 				files: {
 					'ugore/css/main.min.css' : ['ugore/css/main.css'],
 					'ugore/css/admin.min.css' : ['ugore/css/admin.css'],
-					'ugore/css/jquery.fancybox.min.css' : ['ugore/css/jquery.fancybox.css']
+					'ugore/css/jquery.fancybox.min.css' : ['ugore/css/jquery.fancybox.css'],
+					'ugore/css/noto-color-emoji.min.css' : ['ugore/css/noto-color-emoji.css']
 				}
 			}
 		},
